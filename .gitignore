@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+
+# 原始教材 PDF 檔案很大（單檔 40–90MB），而且聊天機器人只需要 wiki/，所以不推上 GitHub
+raw/
+
+.env
+__pycache__/
+.venv/
